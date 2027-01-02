@@ -1,5 +1,7 @@
 # sfmc-sql-converter
 
+<img src="https://raw.githubusercontent.com/JoernBerkefeld/sfmc-sql-converter/main/images/sfmc-sql-converter-256.png" alt="sfmc-sql-converter logo" width="128" height="128">
+
 Converts SQL SELECT queries to Salesforce Marketing Cloud lookup code (SSJS, AMPscript) and back.
 
 You write the query you would run in a query activity. The package gives you the matching code for every lookup method of Marketing Cloud Engagement. It also reads lookup code and gives you the SQL it stands for.
